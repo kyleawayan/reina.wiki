@@ -42,7 +42,7 @@ reina say cap // your message is deleted after being sent
 
 dms you a list of all the commands reina has.
 
-## help on specific command
+## help on a specific command
 `reina help <command>` `reina commands <say>`
 
 get info on a specific command.
