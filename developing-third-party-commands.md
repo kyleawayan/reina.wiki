@@ -19,6 +19,8 @@ then, you can run reina in debug mode by using `npm run dev`. this will restart 
 
 ![example discord screenshot](https://kylan.s3-us-west-1.amazonaws.com/projects/example1.png)
 
+please refer to the [discord.js documentation](https://discord.js.org/#/docs/main/stable/general/welcome) for additional info on developing commands.
+
 note that it is not recommended to use the command downloader in debug mode as a change in files can cause nodemon to restart, breaking the installation process.
 
 # publishing
@@ -27,7 +29,7 @@ to publish your own commands, you need to follow the specific github structure. 
 ## gathering the files
 you will need two files:
 - the main command file (`hi.js`)
-- a init json file for command info (`init.json`)
+- an init json file for command info (`init.json`)
 
 the `init.json` file gives info to reina's command downloader. the file name has to be `init.json`. here is an example `init.json` file for our "hi" command:
 
