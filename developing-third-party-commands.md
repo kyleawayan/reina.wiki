@@ -49,6 +49,14 @@ the `init.json` file gives info to reina's command downloader. the file name has
 - `filename`: the filename of your `.js` file that you will be using. so for our "hi" command, it would be `hi.js`.
 - `dependencies`: any additional dependencies needed for your command. so for our "hi" command, we need `uuid` and `random-words`.
 
+if no additional dependencies are needed, leave it blank:
+
+```
+  "dependencies": [
+    ""
+  ]
+``` 
+
 ## setting up the github repo
 to start, it's recommended to put the "rei-" prefix on your repository title. for example, `rei-ping`. there is no need to create a .gitignore or readme, but it's recommended to put a readme to describe your command or any additional installation instructions if needed.
 
