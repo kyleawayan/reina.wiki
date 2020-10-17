@@ -12,5 +12,7 @@ use the optional `--with-deps` flag to delete the dependencies too. note that re
 
 `reina uninstall rei-hi` `reina uninstall rei-hi --with-deps`
 
+***
+
 ## publishing third-party commands
 please check out the wiki page here.
