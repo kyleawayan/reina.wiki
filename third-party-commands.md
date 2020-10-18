@@ -6,7 +6,7 @@ i am not responsible for any harm caused by installing third-party commands. ple
 `reina install https://github.com/kyleawayan/rei-hi`
 
 ## `reina uninstall`
-uninstall a third party command. you need to restart reina after uninstalling since i need to find a way to clear [the previous json cache](https://github.com/kyleawayan/reina/blob/7eabb9cb7201c0a2ca7b020347c3394259c408d3/commands/uninstall.js#L14) dynamically.
+uninstall a third party command. you need to restart reina after uninstalling because clearing the require cache doesn't work for some reason.
 
 use the optional `--with-deps` flag to delete the dependencies too. note that reina doesn't know what other packages may need dependencies so use this only if absolutely needed.
 
