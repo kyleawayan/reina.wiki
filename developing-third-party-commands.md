@@ -23,3 +23,5 @@ then, you can run reina in debug mode by using `npm run dev`. this will restart 
 please refer to the [discord.js documentation](https://discord.js.org/#/docs/main/stable/general/welcome) for additional info on developing commands.
 
 note that it is not recommended to use the command downloader in debug mode as a change in files can cause nodemon to restart, breaking the installation process.
+
+if you would like to publish your command for others to download, refer to [this wiki page](https://github.com/kyleawayan/reina/wiki/publishing-third-party-commands)
