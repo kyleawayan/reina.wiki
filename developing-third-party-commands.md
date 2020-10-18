@@ -1,4 +1,3 @@
-# developing
 reina uses a dynamic command handler, so it's very easy to make your own commands. you can do so by creating a module in a folder called `custom`. you may need to create this folder if you haven't used the in-built command downloader.
 
 lets make a command that prints a random uuid and puts a random word at the end. make a file called `hi.js` in the `custom` folder:
