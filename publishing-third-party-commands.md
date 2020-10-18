@@ -1,4 +1,4 @@
-to publish your own commands, you need to follow the specific github structure. we will continue with the previous example.
+to publish your own commands, you need to follow the specific github structure. we will continue with the [previous example on the development guide](https://github.com/kyleawayan/reina/wiki/developing-third-party-commands).
 
 ## gathering the files
 you will need two files:
