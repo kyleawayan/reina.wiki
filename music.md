@@ -1,6 +1,6 @@
 ## `reina play`
 
-plays music from youtube. other streaming services will be supported soon. takes searches or urls as input.
+plays music from youtube. [other streaming services will be supported soon](https://github.com/kyleawayan/reina/projects/1). takes searches or urls as input.
 
 `reina play vintage by niki`
 `rei play https://www.youtube.com/watch?v=Bw6Zbjk6MlA`
