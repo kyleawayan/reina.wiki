@@ -1,6 +1,6 @@
 ## `reina play`
 
-plays music using [discord-player](https://github.com/Androz2091/discord-player)
+plays music using [discord-player](https://github.com/Androz2091/discord-player).
 
 `reina play vintage by niki`
 `rei play https://www.youtube.com/watch?v=Bw6Zbjk6MlA`
