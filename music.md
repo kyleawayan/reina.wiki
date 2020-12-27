@@ -10,5 +10,4 @@ plays music from youtube. [other streaming services will be supported soon](http
 - `reina resume`: resume playback
 - `reina skip`: skip the current song playing
 - `reina queue`: show music queue
-- `reina volume`: change the volume of the music (warning: this can get very loud)
 - `reina stop`: disconnect from voice channel and clear the queue
